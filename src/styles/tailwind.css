@@ -1,0 +1,103 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* LP Console semantic tokens — Lumière Pixel warm palette (ivory paper /
+   espresso blocks, amber accent) translated to a dashboard token set.
+   Light and dark values live here; utilities map through @theme inline. */
+:root {
+  --background: oklch(0.945 0.012 78); /* ivory */
+  --foreground: oklch(0.32 0.028 55); /* espresso ink */
+  --card: oklch(0.975 0.009 85); /* cream */
+  --card-foreground: var(--foreground);
+  --muted: oklch(0.915 0.014 80); /* bone */
+  --muted-foreground: oklch(0.56 0.028 55);
+  --border: oklch(0.855 0.016 75); /* stone */
+  --ring: oklch(0.665 0.13 70);
+  --accent: oklch(0.665 0.13 70); /* amber #C8872B */
+  --accent-foreground: oklch(0.985 0.005 85);
+  --destructive: oklch(0.54 0.17 28);
+  --destructive-foreground: oklch(0.985 0.005 85);
+  --warning: oklch(0.62 0.14 50);
+  --success: oklch(0.55 0.1 150);
+  --chart-1: oklch(0.665 0.13 70); /* amber */
+  --chart-2: oklch(0.52 0.06 230); /* slate-teal counterpoint */
+  --chart-3: oklch(0.63 0.045 40); /* rose-taupe */
+  --tier-foundation: oklch(0.63 0.045 40); /* rose-taupe */
+  --tier-growth: oklch(0.665 0.13 70); /* amber */
+  --tier-authority: oklch(0.54 0.17 28); /* deep red */
+}
+
+.dark {
+  --background: oklch(0.215 0.012 55); /* deep espresso */
+  --foreground: oklch(0.925 0.012 80); /* ivory */
+  --card: oklch(0.255 0.014 55);
+  --card-foreground: var(--foreground);
+  --muted: oklch(0.3 0.015 55);
+  --muted-foreground: oklch(0.7 0.022 70);
+  --border: oklch(0.34 0.016 55);
+  --ring: oklch(0.72 0.125 72);
+  --accent: oklch(0.72 0.125 72);
+  --accent-foreground: oklch(0.2 0.015 55);
+  --destructive: oklch(0.62 0.16 28);
+  --destructive-foreground: oklch(0.16 0.01 55);
+  --warning: oklch(0.7 0.13 55);
+  --success: oklch(0.65 0.1 150);
+  --chart-1: oklch(0.72 0.125 72);
+  --chart-2: oklch(0.62 0.07 230);
+  --chart-3: oklch(0.68 0.05 40);
+  --tier-foundation: oklch(0.68 0.05 40);
+  --tier-growth: oklch(0.72 0.125 72);
+  --tier-authority: oklch(0.62 0.16 28);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-warning: var(--warning);
+  --color-success: var(--success);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-tier-foundation: var(--tier-foundation);
+  --color-tier-growth: var(--tier-growth);
+  --color-tier-authority: var(--tier-authority);
+
+  --font-sans:
+    var(--font-inter), -apple-system, BlinkMacSystemFont, 'Helvetica Neue',
+    Arial, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, 'SF Mono', Menlo, monospace;
+  --font-display: var(--font-fraunces), Georgia, 'Times New Roman', serif;
+
+  /* Square-leaning radii per the house design system */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+
+  /* Espresso-tinted shadows, no glow */
+  --shadow-card: 0 1px 2px 0 oklch(0.32 0.028 55 / 0.06);
+  --shadow-drawer: 0 8px 30px -6px oklch(0.32 0.028 55 / 0.25);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+/* Numbers read in mono across the dashboard */
+.tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
