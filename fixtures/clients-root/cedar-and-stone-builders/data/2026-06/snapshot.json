@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "meta": { "client": "cedar-and-stone-builders", "month": "2026-06", "pulled_at": "2026-06-02", "tier": "authority" },
+  "rankings": {
+    "total": 471, "top3": 19, "top10": 76,
+    "movers_up": [
+      { "term": "adu builder san jose", "from": 9, "to": 6, "url": "/services/adu-construction" },
+      { "term": "custom home builder san jose", "from": 5, "to": 4, "url": "/services/custom-homes" }
+    ],
+    "movers_down": [
+      { "term": "home remodel contractor san jose", "from": 7, "to": 8, "url": "/services/remodeling" }
+    ]
+  },
+  "tracked_terms": [
+    { "term": "custom home builder san jose", "position": 4,
+      "local_pack": { "present": true, "position": 2 },
+      "aio": { "present": true, "client_cited": false, "cited_domains": ["summitvalleybuilders.com", "houzz.com"] },
+      "top3_domains": ["summitvalleybuilders.com", "cedarandstonebuilders.com", "baymodernconstruction.com"] },
+    { "term": "adu builder san jose", "position": 6,
+      "local_pack": { "present": true, "position": 3 },
+      "aio": { "present": true, "client_cited": false, "cited_domains": ["aduprosbayarea.com"] },
+      "top3_domains": ["summitvalleybuilders.com", "aduprosbayarea.com", "cedarandstonebuilders.com"] },
+    { "term": "home remodel contractor san jose", "position": 8,
+      "local_pack": { "present": false, "position": null },
+      "aio": { "present": false, "client_cited": false, "cited_domains": [] },
+      "top3_domains": ["baymodernconstruction.com", "remodelworks.com", "summitvalleybuilders.com"] },
+    { "term": "kitchen remodel san jose", "position": 6,
+      "local_pack": { "present": true, "position": 4 },
+      "aio": { "present": true, "client_cited": false, "cited_domains": ["houzz.com"] },
+      "top3_domains": ["summitvalleybuilders.com", "kitchencraftsj.com", "cedarandstonebuilders.com"] },
+    { "term": "design build firm san jose", "position": 14,
+      "local_pack": { "present": false, "position": null },
+      "aio": { "present": true, "client_cited": false, "cited_domains": ["summitvalleybuilders.com"] },
+      "top3_domains": ["summitvalleybuilders.com", "baymodernconstruction.com", "designbuildsj.com"] }
+  ],
+  "gbp": { "rating": 4.9, "review_count": 85, "new_reviews": 3, "nap_ok": true },
+  "ga4": null,
+  "gsc": null,
+  "ai": { "mentions_google_aio": 2, "mentions_chatgpt": 2, "new_mentions": [] },
+  "competitors": {
+    "entered_top3": [
+      { "domain": "summitvalleybuilders.com", "term": "kitchen remodel san jose" }
+    ],
+    "left_top3": [
+      { "domain": "kitchencraftsj.com", "term": "kitchen remodel san jose" }
+    ],
+    "gbp": [
+      { "name": "Summit Valley Builders", "rating": 4.7, "review_count": 61 },
+      { "name": "Bay Modern Construction", "rating": 4.5, "review_count": 108 }
+    ]
+  }
+}

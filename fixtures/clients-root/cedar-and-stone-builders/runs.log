@@ -1,0 +1,2 @@
+{"ts":"2026-07-02T06:38:11-07:00","run_id":"f7a1c2d4-0000-4000-8000-000000000002","action":"w1-snapshot","client":"cedar-and-stone-builders","session_id":"ses-fixture-0002","status":"ok","cost_usd":0.62,"turns":19,"duration_ms":148000,"note":null}
+{"ts":"2026-07-05T07:04:52-07:00","run_id":"f7a1c2d4-0000-4000-8000-000000000003","action":"visibility-trend","client":"cedar-and-stone-builders","session_id":"ses-fixture-0003","status":"ok","cost_usd":0.41,"turns":12,"duration_ms":96000,"note":"new ChatGPT mention flagged as headline win"}

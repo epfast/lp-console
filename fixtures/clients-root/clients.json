@@ -1,0 +1,65 @@
+{
+  "clients": [
+    {
+      "name": "Cedar & Stone Builders",
+      "active": true,
+      "tier": "authority",
+      "industry": "real-estate",
+      "domain": "cedarandstonebuilders.com",
+      "repo": "git@github.com:lumierepixel/cedar-and-stone-builders.git",
+      "folder": "~/lp-clients/cedar-and-stone-builders",
+      "location_name": "San Jose,California,United States",
+      "brand": "Cedar & Stone Builders",
+      "gbp_name": "Cedar & Stone Builders - San Jose",
+      "tracked_terms": [
+        "custom home builder san jose",
+        "adu builder san jose",
+        "home remodel contractor san jose",
+        "kitchen remodel san jose",
+        "design build firm san jose"
+      ],
+      "quarter_marker_month": 2
+    },
+    {
+      "name": "Harbor Dental",
+      "active": true,
+      "tier": "growth",
+      "industry": "lifestyle",
+      "domain": "harbordentalsj.com",
+      "repo": "git@github.com:lumierepixel/harbor-dental.git",
+      "folder": "~/lp-clients/harbor-dental",
+      "location_name": "San Jose,California,United States",
+      "brand": "Harbor Dental",
+      "gbp_name": "Harbor Dental - Willow Glen",
+      "tracked_terms": [
+        "dentist san jose",
+        "cosmetic dentist san jose",
+        "dental implants san jose",
+        "emergency dentist san jose",
+        "invisalign san jose"
+      ],
+      "quarter_marker_month": 1
+    },
+    {
+      "name": "Bloom Wellness Studio",
+      "active": true,
+      "tier": "foundation",
+      "industry": "lifestyle",
+      "domain": "bloomwellnessstudio.com",
+      "repo": "git@github.com:lumierepixel/bloom-wellness.git",
+      "folder": "~/lp-clients/bloom-wellness",
+      "location_name": "Los Gatos,California,United States",
+      "brand": "Bloom Wellness Studio",
+      "gbp_name": "Bloom Wellness Studio",
+      "tracked_terms": [
+        "med spa los gatos",
+        "facial los gatos",
+        "massage therapy los gatos",
+        "skin care clinic los gatos",
+        "wellness studio los gatos"
+      ],
+      "quarter_marker_month": 3
+    }
+  ],
+  "_notes": "SYNTHETIC FIXTURE for LP Console development. No real clients. Shape per lp-skills/_templates/clients.example.json."
+}

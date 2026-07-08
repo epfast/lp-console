@@ -1,0 +1,9 @@
+{
+  "pulled_at": "2026-05-14",
+  "source": "on_page_lighthouse",
+  "pages": [
+    { "url": "https://cedarandstonebuilders.com/", "performance": 92, "accessibility": 96, "best_practices": 100, "seo": 100, "lcp_ms": 1840, "cls": 0.02, "inp_ms": 110 },
+    { "url": "https://cedarandstonebuilders.com/services/custom-homes", "performance": 95, "accessibility": 98, "best_practices": 100, "seo": 100, "lcp_ms": 1620, "cls": 0.01, "inp_ms": 95 },
+    { "url": "https://cedarandstonebuilders.com/portfolio", "performance": 84, "accessibility": 96, "best_practices": 96, "seo": 100, "lcp_ms": 2410, "cls": 0.04, "inp_ms": 180 }
+  ]
+}

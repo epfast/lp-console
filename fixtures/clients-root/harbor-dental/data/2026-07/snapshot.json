@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "meta": { "client": "harbor-dental", "month": "2026-07", "pulled_at": "2026-07-02", "tier": "growth" },
+  "rankings": {
+    "total": 304, "top3": 9, "top10": 41,
+    "movers_up": [],
+    "movers_down": [
+      { "term": "dentist san jose", "from": 7, "to": 10, "url": "/" },
+      { "term": "cosmetic dentist san jose", "from": 9, "to": 13, "url": "/services/cosmetic-dentistry" },
+      { "term": "dental implants san jose", "from": 11, "to": 15, "url": "/services/dental-implants" },
+      { "term": "invisalign san jose", "from": 8, "to": 11, "url": "/services/invisalign" }
+    ]
+  },
+  "tracked_terms": [
+    { "term": "dentist san jose", "position": 10,
+      "local_pack": { "present": true, "position": 3 },
+      "aio": { "present": true, "client_cited": false, "cited_domains": ["ada.org", "brightsmilesj.com"] },
+      "top3_domains": ["brightsmilesj.com", "willowglendental.com", "sanjosedentalgroup.com"] },
+    { "term": "cosmetic dentist san jose", "position": 13,
+      "local_pack": { "present": true, "position": 4 },
+      "aio": { "present": false, "client_cited": false, "cited_domains": [] },
+      "top3_domains": ["brightsmilesj.com", "smilecraftsj.com", "willowglendental.com"] },
+    { "term": "dental implants san jose", "position": 15,
+      "local_pack": { "present": false, "position": null },
+      "aio": { "present": true, "client_cited": false, "cited_domains": ["mayoclinic.org", "implantcentersj.com"] },
+      "top3_domains": ["implantcentersj.com", "brightsmilesj.com", "sanjosedentalgroup.com"] },
+    { "term": "emergency dentist san jose", "position": 6,
+      "local_pack": { "present": true, "position": 2 },
+      "aio": { "present": false, "client_cited": false, "cited_domains": [] },
+      "top3_domains": ["urgentdentalsj.com", "harbordentalsj.com", "brightsmilesj.com"] },
+    { "term": "invisalign san jose", "position": 11,
+      "local_pack": { "present": false, "position": null },
+      "aio": { "present": true, "client_cited": false, "cited_domains": ["invisalign.com"] },
+      "top3_domains": ["smilecraftsj.com", "brightsmilesj.com", "alignorthosj.com"] }
+  ],
+  "gbp": { "rating": 4.8, "review_count": 214, "new_reviews": 0, "nap_ok": true },
+  "ga4": null,
+  "gsc": null,
+  "competitors": {
+    "entered_top3": [],
+    "left_top3": [],
+    "gbp": [
+      { "name": "Bright Smile San Jose", "rating": 4.7, "review_count": 351 },
+      { "name": "Willow Glen Dental", "rating": 4.9, "review_count": 190 }
+    ]
+  }
+}

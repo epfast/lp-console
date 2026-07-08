@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "meta": { "client": "cedar-and-stone-builders", "month": "2026-07", "pulled_at": "2026-07-02", "tier": "authority" },
+  "rankings": {
+    "total": 486, "top3": 22, "top10": 79,
+    "movers_up": [
+      { "term": "custom home builder san jose", "from": 4, "to": 3, "url": "/services/custom-homes" },
+      { "term": "design build firm san jose", "from": 14, "to": 8, "url": "/services/design-build" }
+    ],
+    "movers_down": [
+      { "term": "kitchen remodel san jose", "from": 6, "to": 9, "url": "/services/kitchen-remodeling" }
+    ]
+  },
+  "tracked_terms": [
+    { "term": "custom home builder san jose", "position": 3,
+      "local_pack": { "present": true, "position": 2 },
+      "aio": { "present": true, "client_cited": true, "cited_domains": ["cedarandstonebuilders.com", "houzz.com"] },
+      "top3_domains": ["summitvalleybuilders.com", "cedarandstonebuilders.com", "baymodernconstruction.com"] },
+    { "term": "adu builder san jose", "position": 5,
+      "local_pack": { "present": true, "position": 3 },
+      "aio": { "present": true, "client_cited": false, "cited_domains": ["aduprosbayarea.com"] },
+      "top3_domains": ["summitvalleybuilders.com", "aduprosbayarea.com", "cedarandstonebuilders.com"] },
+    { "term": "home remodel contractor san jose", "position": 8,
+      "local_pack": { "present": false, "position": null },
+      "aio": { "present": false, "client_cited": false, "cited_domains": [] },
+      "top3_domains": ["baymodernconstruction.com", "summitvalleybuilders.com", "remodelworks.com"] },
+    { "term": "kitchen remodel san jose", "position": 9,
+      "local_pack": { "present": false, "position": null },
+      "aio": { "present": true, "client_cited": false, "cited_domains": ["houzz.com", "summitvalleybuilders.com"] },
+      "top3_domains": ["summitvalleybuilders.com", "kitchencraftsj.com", "baymodernconstruction.com"] },
+    { "term": "design build firm san jose", "position": 8,
+      "local_pack": { "present": false, "position": null },
+      "aio": { "present": true, "client_cited": false, "cited_domains": ["summitvalleybuilders.com"] },
+      "top3_domains": ["summitvalleybuilders.com", "baymodernconstruction.com", "designbuildsj.com"] }
+  ],
+  "gbp": { "rating": 4.9, "review_count": 87, "new_reviews": 2, "nap_ok": true },
+  "ga4": null,
+  "gsc": null,
+  "ai": {
+    "mentions_google_aio": 4, "mentions_chatgpt": 3,
+    "new_mentions": [
+      { "platform": "chatgpt", "query": "best custom home builder in san jose", "excerpt": "Cedar & Stone Builders is frequently recommended for design-build custom homes in the South Bay, with a portfolio focused on Willow Glen and Los Gatos...", "url": null },
+      { "platform": "google_aio", "query": "custom home builder san jose", "excerpt": "Cited in the AI Overview alongside Houzz.", "url": null }
+    ]
+  },
+  "competitors": {
+    "entered_top3": [
+      { "domain": "baymodernconstruction.com", "term": "home remodel contractor san jose" }
+    ],
+    "left_top3": [
+      { "domain": "remodelworks.com", "term": "home remodel contractor san jose" }
+    ],
+    "gbp": [
+      { "name": "Summit Valley Builders", "rating": 4.7, "review_count": 64 },
+      { "name": "Bay Modern Construction", "rating": 4.5, "review_count": 112 }
+    ]
+  }
+}

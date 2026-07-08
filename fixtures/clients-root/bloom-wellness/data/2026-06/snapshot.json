@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "meta": { "client": "bloom-wellness", "month": "2026-06", "pulled_at": "2026-06-03", "tier": "foundation" },
+  "rankings": null,
+  "tracked_terms": [
+    { "term": "med spa los gatos", "position": 14,
+      "local_pack": { "present": false, "position": null },
+      "aio": { "present": true, "client_cited": false, "cited_domains": ["realself.com"] },
+      "top3_domains": ["losgatosmedspa.com", "serenityspalg.com", "glowaesthetics.com"] },
+    { "term": "facial los gatos", "position": 9,
+      "local_pack": { "present": true, "position": 5 },
+      "aio": { "present": false, "client_cited": false, "cited_domains": [] },
+      "top3_domains": ["serenityspalg.com", "glowaesthetics.com", "bloomwellnessstudio.com"] },
+    { "term": "massage therapy los gatos", "position": 12,
+      "local_pack": { "present": false, "position": null },
+      "aio": { "present": false, "client_cited": false, "cited_domains": [] },
+      "top3_domains": ["lgmassageworks.com", "serenityspalg.com", "elementsmassage.com"] },
+    { "term": "skin care clinic los gatos", "position": 17,
+      "local_pack": { "present": false, "position": null },
+      "aio": { "present": false, "client_cited": false, "cited_domains": [] },
+      "top3_domains": ["glowaesthetics.com", "losgatosdermatology.com", "serenityspalg.com"] },
+    { "term": "wellness studio los gatos", "position": 5,
+      "local_pack": { "present": true, "position": 3 },
+      "aio": { "present": false, "client_cited": false, "cited_domains": [] },
+      "top3_domains": ["bloomwellnessstudio.com", "serenityspalg.com", "lgyogacollective.com"] }
+  ],
+  "gbp": { "rating": 4.6, "review_count": 58, "new_reviews": null, "nap_ok": false },
+  "ga4": null,
+  "gsc": null,
+  "competitors": { "entered_top3": [], "left_top3": [], "gbp": [
+    { "name": "Serenity Spa Los Gatos", "rating": 4.8, "review_count": 96 }
+  ] }
+}

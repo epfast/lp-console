@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "meta": { "client": "cedar-and-stone-builders", "month": "2026-05", "pulled_at": "2026-05-02", "tier": "authority" },
+  "rankings": {
+    "total": 452, "top3": 17, "top10": 71,
+    "movers_up": [
+      { "term": "design build firm san jose", "from": 18, "to": 14, "url": "/services/design-build" }
+    ],
+    "movers_down": []
+  },
+  "tracked_terms": [
+    { "term": "custom home builder san jose", "position": 5,
+      "local_pack": { "present": true, "position": 3 },
+      "aio": { "present": true, "client_cited": false, "cited_domains": ["summitvalleybuilders.com", "houzz.com"] },
+      "top3_domains": ["summitvalleybuilders.com", "baymodernconstruction.com", "cedarandstonebuilders.com"] },
+    { "term": "adu builder san jose", "position": 9,
+      "local_pack": { "present": true, "position": 4 },
+      "aio": { "present": true, "client_cited": false, "cited_domains": ["aduprosbayarea.com"] },
+      "top3_domains": ["summitvalleybuilders.com", "aduprosbayarea.com", "baymodernconstruction.com"] },
+    { "term": "home remodel contractor san jose", "position": 7,
+      "local_pack": { "present": false, "position": null },
+      "aio": { "present": false, "client_cited": false, "cited_domains": [] },
+      "top3_domains": ["baymodernconstruction.com", "remodelworks.com", "summitvalleybuilders.com"] },
+    { "term": "kitchen remodel san jose", "position": 6,
+      "local_pack": { "present": true, "position": 3 },
+      "aio": { "present": true, "client_cited": false, "cited_domains": ["houzz.com"] },
+      "top3_domains": ["kitchencraftsj.com", "cedarandstonebuilders.com", "baymodernconstruction.com"] },
+    { "term": "design build firm san jose", "position": 14,
+      "local_pack": { "present": false, "position": null },
+      "aio": { "present": true, "client_cited": false, "cited_domains": ["summitvalleybuilders.com"] },
+      "top3_domains": ["summitvalleybuilders.com", "baymodernconstruction.com", "designbuildsj.com"] }
+  ],
+  "gbp": { "rating": 4.9, "review_count": 82, "new_reviews": null, "nap_ok": true },
+  "ga4": null,
+  "gsc": null,
+  "ai": {
+    "mentions_google_aio": 2, "mentions_chatgpt": 2,
+    "new_mentions": [
+      { "platform": "chatgpt", "query": "design build firm san jose worth it", "excerpt": "Firms like Cedar & Stone Builders handle architecture and construction under one contract, which typically shortens timelines...", "url": null }
+    ]
+  },
+  "competitors": { "entered_top3": [], "left_top3": [], "gbp": [
+    { "name": "Summit Valley Builders", "rating": 4.7, "review_count": 58 },
+    { "name": "Bay Modern Construction", "rating": 4.5, "review_count": 104 }
+  ] }
+}

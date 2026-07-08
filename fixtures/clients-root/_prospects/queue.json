@@ -1,0 +1,47 @@
+{
+  "queue": [
+    {
+      "domain": "summitpeakremodeling.com",
+      "company": "Summit Peak Remodeling",
+      "segment": "real-estate",
+      "source": "ai-visibility-audit lead magnet list",
+      "status": "queued",
+      "added": "2026-06-28"
+    },
+    {
+      "domain": "goldenstateveterinary.com",
+      "company": "Golden State Veterinary",
+      "segment": "lifestyle",
+      "source": "lp-outreach-engine ICP pull",
+      "status": "queued",
+      "added": "2026-07-01"
+    },
+    {
+      "domain": "pacificcrestlandscapes.com",
+      "company": "Pacific Crest Landscapes",
+      "segment": "real-estate",
+      "source": "lp-outreach-engine ICP pull",
+      "status": "queued",
+      "added": "2026-07-03"
+    },
+    {
+      "domain": "blueharborspa.com",
+      "company": "Blue Harbor Spa",
+      "segment": "travel-hospitality",
+      "source": "ai-visibility-audit lead magnet list",
+      "status": "briefed",
+      "added": "2026-06-25",
+      "briefed": "2026-07-06"
+    },
+    {
+      "domain": "vistadentalgroup.com",
+      "company": "Vista Dental Group",
+      "segment": "lifestyle",
+      "source": "lp-outreach-engine ICP pull",
+      "status": "briefed",
+      "added": "2026-06-20",
+      "briefed": "2026-06-30"
+    }
+  ],
+  "_notes": "SYNTHETIC FIXTURE. Shape per lp-skills/_templates/prospects-queue.example.json."
+}
