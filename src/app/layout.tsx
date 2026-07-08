@@ -1,3 +1,4 @@
+import { RunDrawer } from '@/components/run/RunDrawer'
 import { Header } from '@/components/shell/Header'
 import { ThemeProvider } from '@/components/theme/ThemeProvider'
 import { getTheme, getThemeScript } from '@teispace/next-themes/server'
@@ -66,6 +67,7 @@ export default async function RootLayout({
           <div className="mx-auto w-full max-w-[1600px] flex-1 px-6 py-6">
             {children}
           </div>
+          <RunDrawer />
         </ThemeProvider>
       </body>
     </html>

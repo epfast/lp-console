@@ -20,7 +20,8 @@ export interface ActionDef {
   allowedTools?: string[]
   /** Adds mcp__<LP_MCP_SERVER_NAME>__* to the allowlist at spawn time. */
   needsMcp?: boolean
-  maxTurns?: number
+  /** Hard spend cap passed as --max-budget-usd (CLI-verified). */
+  maxBudgetUsd?: number
   /** Model override; default comes from LP_RUN_MODEL (else sonnet). */
   model?: string
   /** Where this prompt's canonical scheduled version lives, for traceability. */
@@ -42,7 +43,7 @@ export const ACTIONS: ActionDef[] = [
     sourceLoop: 'loops/w1-snapshot-task.md',
     allowedTools: ['Write', 'Edit'],
     needsMcp: true,
-    maxTurns: 25,
+    maxBudgetUsd: 3,
     buildPrompt: (ctx) => {
       const c = ctx.client
       const authority = c?.tier === 'authority'
@@ -64,7 +65,7 @@ export const ACTIONS: ActionDef[] = [
     sourceLoop: 'loops/w1-snapshot-task.md',
     allowedTools: ['Write', 'Edit'],
     needsMcp: true,
-    maxTurns: 50,
+    maxBudgetUsd: 8,
     buildPrompt: (ctx) =>
       [
         'Pull the monthly data snapshot for every active client, exactly once each, per client-website-month Pass 1 step 2. This working directory is the clients root; read clients.json here and process every client with active=true.',
@@ -83,7 +84,7 @@ export const ACTIONS: ActionDef[] = [
     appliesTo: (c) => c.tier !== 'foundation',
     allowedTools: ['Write', 'Edit'],
     needsMcp: true,
-    maxTurns: 25,
+    maxBudgetUsd: 3,
     buildPrompt: (ctx) =>
       [
         `Run the aeo-topical-map skill in monthly-delta mode for ${name(ctx)} against the cached snapshot at ${slug(ctx)}/data/${ctx.month}/snapshot.json (this working directory is the clients root).`,
@@ -100,7 +101,7 @@ export const ACTIONS: ActionDef[] = [
     kind: 'run',
     allowedTools: ['Write'],
     needsMcp: true,
-    maxTurns: 15,
+    maxBudgetUsd: 1.5,
     buildPrompt: (ctx) =>
       [
         `Run review-response-writer for ${name(ctx)} (GBP listing: "${ctx.client?.gbp_name ?? ''}").`,
@@ -116,7 +117,7 @@ export const ACTIONS: ActionDef[] = [
     scope: 'client',
     kind: 'run',
     allowedTools: ['Write'],
-    maxTurns: 15,
+    maxBudgetUsd: 1.5,
     buildPrompt: (ctx) =>
       [
         `Run monthly-client-report for ${name(ctx)} for ${fmtMonth(ctx.month)} using ONLY the cached data in ${slug(ctx)}/data/${ctx.month}/ (snapshot.json, delta-summary.md, ai-visibility.md if present), ${slug(ctx)}/05-reports/visibility-trend.csv if present, and the shipped work in ${slug(ctx)}/changelog.md. Do not pull any new data.`,
@@ -134,7 +135,7 @@ export const ACTIONS: ActionDef[] = [
     sourceLoop: 'loops/visibility-monthly-routine.md',
     allowedTools: ['Write', 'Edit'],
     needsMcp: true,
-    maxTurns: 20,
+    maxBudgetUsd: 2,
     buildPrompt: (ctx) =>
       [
         `Produce this month's AI-visibility trend entry for ${name(ctx)} per the ai-visibility-audit skill in measured mode (this working directory is the clients root).`,
@@ -153,7 +154,7 @@ export const ACTIONS: ActionDef[] = [
     sourceLoop: 'loops/prospect-teardown-queue.md',
     allowedTools: ['Write', 'Edit'],
     needsMcp: true,
-    maxTurns: 40,
+    maxBudgetUsd: 5,
     buildPrompt: () =>
       [
         'Work the prospect teardown queue in _prospects/ under this working directory (the clients root), so outreach always has a real, current hook.',
@@ -171,7 +172,7 @@ export const ACTIONS: ActionDef[] = [
     kind: 'run',
     hidden: true,
     allowedTools: [],
-    maxTurns: 1,
+    maxBudgetUsd: 0.1,
     model: 'haiku',
     buildPrompt: () => 'Reply with the single word OK.',
   },
